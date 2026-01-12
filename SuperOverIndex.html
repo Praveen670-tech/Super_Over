@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Over Cricket Game</title>
+    <link rel="stylesheet" href="SuperOverStyles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1> Super Over Cricket</h1>
+
+        <div class="teams-container">
+            <!-- Team 1 -->
+            <div class="team-section team-1" id="team1Section">
+                <div class="team-header">Team 1</div>
+                <div class="team-info">
+                    <p><b>Balls Faced:</b> <span id="team1Ball">0</span> / 6</p>
+                    <p><b>Wickets Lost:</b> <span id="team1Wicket">0</span> / 2</p>
+                    <p><b>Total Runs:</b> <span id="team1Runs">0</span></p>
+                </div>
+            </div>
+
+            <!-- Team 2 -->
+            <div class="team-section team-2" id="team2Section" class="inactive">
+                <div class="team-header">Team 2</div>
+                <div class="team-info">
+                    <p><b>Balls Faced:</b> <span id="team2Ball">0</span> / 6</p>
+                    <p><b>Wickets Lost:</b> <span id="team2Wicket">0</span> / 2</p>
+                    <p><b>Total Runs:</b> <span id="team2Runs">0</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ball-outcomes">
+            <p><b>Possible Outcomes:</b> Run (0, 1, 2, 4, 6) | Wicket (W) | Wide (WD) | No Ball (NB)</p>
+        </div>
+
+        <div class="action-buttons">
+            <button onclick="playBall()" id="playBtn">Play Ball</button>
+            <button onclick="resetGame()" class="reset-btn">New Game</button>
+        </div>
+
+        <div class="message-box">
+            <h2 id="message"></h2>
+            <p id="gameStatus"></p>
+        </div>
+
+        <div class="result-box" id="resultBox" class="hidden">
+            <h2 id="resultMessage"></h2>
+            <p id="resultDetails"></p>
+        </div>
+    </div>
+
+    <script src="SuperOverScript.js"></script>
+</body>
+
+</html>

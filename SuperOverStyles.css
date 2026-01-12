@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0b3d2e 0%, #1a5c3e 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: linear-gradient(135deg, #145a32 0%, #1e7e34 100%);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 36px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    color: #ffd700;
+}
+
+/* Teams Container */
+.teams-container {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.team-section {
+    flex: 0 1 calc(50% - 15px);
+    min-width: 280px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #1abc9c;
+    transition: all 0.3s ease;
+}
+
+.team-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(26, 188, 156, 0.3);
+}
+
+.team-1 {
+    border-color: #ff6b6b;
+    background: rgba(255, 107, 107, 0.1);
+}
+
+.team-2 {
+    border-color: #4ecdc4;
+    background: rgba(78, 205, 196, 0.1);
+}
+
+.team-header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.team-1 .team-header {
+    color: #ff6b6b;
+}
+
+.team-2 .team-header {
+    color: #4ecdc4;
+}
+
+.team-section.inactive {
+    opacity: 0.5;
+}
+
+.team-info p {
+    font-size: 16px;
+    margin: 12px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.team-info span {
+    font-weight: bold;
+    font-size: 18px;
+    color: #ffd700;
+}
+
+/* Ball Outcomes */
+.ball-outcomes {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.ball-outcomes p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 15px 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#playBtn {
+    background: linear-gradient(135deg, #1abc9c, #16a085);
+    color: white;
+    box-shadow: 0 5px 15px rgba(26, 188, 156, 0.4);
+}
+
+#playBtn:hover:not(:disabled) {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(26, 188, 156, 0.6);
+    background: linear-gradient(135deg, #16a085, #117a65);
+}
+
+#playBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.reset-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+}
+
+.reset-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(231, 76, 60, 0.6);
+    background: linear-gradient(135deg, #c0392b, #a93226);
+}
+
+/* Message Box */
+.message-box {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 4px solid #1abc9c;
+}
+
+#message {
+    font-size: 24px;
+    margin: 0 0 10px 0;
+    color: #ffd700;
+}
+
+#gameStatus {
+    font-size: 14px;
+    margin: 0;
+    color: #ecf0f1;
+    line-height: 1.6;
+}
+
+/* Result Box */
+.result-box {
+    background: rgba(26, 188, 156, 0.2);
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #ffd700;
+    margin-top: 20px;
+}
+
+.result-box.hidden {
+    display: none;
+}
+
+#resultMessage {
+    font-size: 32px;
+    margin: 0 0 15px 0;
+    color: #ffd700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#resultDetails {
+    font-size: 16px;
+    margin: 0;
+    color: #ecf0f1;
+    white-space: pre-line;
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .teams-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .team-section {
+        flex: 1;
+    }
+
+    .action-buttons {
+        gap: 10px;
+    }
+
+    button {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+
+    #message {
+        font-size: 20px;
+    }
+
+    #resultMessage {
+        font-size: 26px;
+    }
+}
